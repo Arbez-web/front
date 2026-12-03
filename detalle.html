@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurum Motors - Detalle</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <header class="fondo-oscuro">
+        <div class="contenido">
+            <div class="cabecera">
+                <h1 class="cabecera__titulo">Aurum Motors</h1>
+                <nav class="cabecera__navegacion">
+                    <a class="navegacion__link" href="index.html">Coches</a>
+                    <a class="navegacion__link" href="formulario.html">Nuevo coche</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main class="principal contenido">
+        <a class="detalle__volver" href="index.html">Volver al catálogo</a>
+        <article class="detalle">
+            <img class="detalle__imagen" src="img/Lamborghini Gallardo.jpg" alt="Lamborghini Gallardo">
+            <section class="detalle__info">
+                <h2 class="detalle__titulo">Lamborghini Gallardo</h2>
+                <p class="detalle__descripcion">Deportivo italiano con motor V10 y tracción total, pensado para disfrutar de la conducción.</p>
+                <dl class="datos">
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Potencia</dt>
+                        <dd class="datos__valor">520 CV</dd>
+                    </div>
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Precio</dt>
+                        <dd class="datos__valor">189.900 €</dd>
+                    </div>
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Fecha de lanzamiento</dt>
+                        <dd class="datos__valor">15/03/2003</dd>
+                    </div>
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Eléctrico</dt>
+                        <dd class="datos__valor">No</dd>
+                    </div>
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Plazas</dt>
+                        <dd class="datos__valor">2</dd>
+                    </div>
+                </dl>
+                <div class="detalle__acciones">
+                    <a class="boton boton--principal" href="formulario.html">Editar</a>
+                    <a class="boton" href="#borrar">Borrar</a>
+                </div>
+            </section>
+        </article>
+    </main>
+    <div class="popup" id="borrar">
+        <div class="popup__caja">
+            <h3 class="popup__titulo">¿Borrar este coche?</h3>
+            <p class="popup__texto">Esta acción no se puede deshacer.</p>
+            <div class="popup__acciones">
+                <a class="boton" href="#">Cancelar</a>
+                <a class="boton boton--peligro" href="#">Sí, borrar</a>
+            </div>
+        </div>
+    </div>
+    <footer class="fondo-oscuro">
+        <div class="contenido">
+            <div class="pie">© 2026 Aurum Motors</div>
+        </div>
+    </footer>
+</body>
+</html>
