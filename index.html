@@ -1,241 +1,451 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aurum Motors - Catálogo</title>
-    <link rel="icon" type="image/png" href="./assets/img/favicon.png">
+    <meta name="description" content="Descubre y gestiona nuestra selección de vehículos deportivos en Aurum Motors.">
 
+    <title>Aurum Motors | Catálogo de vehículos</title>
+
+    <link rel="icon" type="image/png" href="./assets/img/favicon.png">
     <link rel="stylesheet" href="./assets/css/reset.css">
     <link rel="stylesheet" href="./assets/css/styles.css">
 </head>
+
 <body>
+
     <header class="fondo-oscuro">
         <div class="contenido">
             <div class="cabecera">
-                <h1 class="cabecera__titulo">Coches y tal "falta nombre"</h1>
-                <nav class="cabecera__navegacion">
-                    <a class="navegacion__link" href="#detalles">Coches</a>
-                    <a class="navegacion__link" href="#formulario">Nuevo coche</a>
+                <h1 class="cabecera__titulo">Aurum Motors</h1>
+
+                <nav class="cabecera__navegacion" aria-label="Navegación principal">
+                    <a class="navegacion__link" href="#catalogo">Catálogo</a>
+                    <a class="navegacion__link" href="#formulario">Añadir vehículo</a>
                 </nav>
             </div>
         </div>
     </header>
-    <section class="portada">
+
+    <section class="portada" aria-labelledby="portada-titulo">
         <div class="contenido">
-            <h2 class="portada__titulo">Cada coche, una forma de viajar</h2>
-            <p class="portada__texto">Consulta, añade y gestiona los deportivos de nuestro catálogo.</p>
+            <h2 class="portada__titulo" id="portada-titulo">
+                Cada coche, una forma de viajar
+            </h2>
+
+            <p class="portada__texto">
+                Consulta, añade y gestiona los deportivos de nuestro catálogo.
+            </p>
         </div>
     </section>
+
     <main class="principal contenido">
-        <section>
+
+        <section id="catalogo" class="listado" aria-labelledby="catalogo-titulo">
             <div class="listado__cabecera">
-                <h2 class="listado__titulo">Catálogo de coches</h2>
-                <a class="boton boton--principal" href="formulario.html">Añadir coche</a>
+                <h2 class="listado__titulo" id="catalogo-titulo">
+                    Catálogo de coches
+                </h2>
+
+                <a class="boton boton--principal" href="#formulario">
+                    Añadir coche
+                </a>
             </div>
+
             <div class="grid__tarjetas">
-            <article class="tarjeta">
-                <img class="tarjeta__imagen" src="assets/img/Lamborghini Gallardo.jpg" alt="Lamborghini Gallardo">
-                <div class="tarjeta__cuerpo">
-                    <h3 class="tarjeta__titulo">Lamborghini Gallardo</h3>
-                    <p class="tarjeta__descripcion">Deportivo italiano con motor V10 y tracción total.</p>
-                </div>
-                <div class="tarjeta__pie">
-                    <div class="tarjeta__precio">189.900 €</div>
-                    <div class="tarjeta__acciones">
-                        <a class="acciones__link" href="detalle.html">Ver</a>
-                        <a class="acciones__link" href="formulario.html">Editar</a>
-                        <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
-                    </div>
-                </div>
-            </article>
-            <article class="tarjeta">
-                <img class="tarjeta__imagen" src="assets/img/Chevrolet Corvette C6.jpg" alt="Chevrolet Corvette C6">
-                <div class="tarjeta__cuerpo">
-                    <h3 class="tarjeta__titulo">Chevrolet Corvette C6</h3>
-                    <p class="tarjeta__descripcion">El deportivo americano de motor V8 y diseño clásico.</p>
-                </div>
-                <div class="tarjeta__pie">
-                    <div class="tarjeta__precio">64.500 €</div>
-                    <div class="tarjeta__acciones">
-                        <a class="acciones__link" href="detalle.html">Ver</a>
-                        <a class="acciones__link" href="formulario.html">Editar</a>
-                        <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
-                    </div>
-                </div>
-            </article>
-            <article class="tarjeta">
-                <img class="tarjeta__imagen" src="assets/img/porsche-carrera-gt-.jpg" alt="Porsche Carrera GT">
-                <div class="tarjeta__cuerpo">
-                    <h3 class="tarjeta__titulo">Porsche Carrera GT</h3>
-                    <p class="tarjeta__descripcion">Superdeportivo con motor V10 heredado de la competición.</p>
-                </div>
-                <div class="tarjeta__pie">
-                    <div class="tarjeta__precio">850.000 €</div>
-                    <div class="tarjeta__acciones">
-                        <a class="acciones__link" href="detalle.html">Ver</a>
-                        <a class="acciones__link" href="formulario.html">Editar</a>
-                        <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
-                    </div>
-                </div>
-            </article>
-            <article class="tarjeta">
-                <img class="tarjeta__imagen" src="assets/img/Mercedes_BenzSLRMcLaren.jpg" alt="Mercedes_BenzSLRMcLaren">
 
+                <article class="tarjeta">
+                    <img
+                        class="tarjeta__imagen"
+                        src="./assets/img/Lamborghini Gallardo.jpg"
+                        alt="Lamborghini Gallardo"
+                        width="640"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                    >
 
-                <div class="tarjeta__cuerpo">
-                    <h3 class="tarjeta__titulo">Mercedes-Benz SLR McLaren</h3>
-                    <p class="tarjeta__descripcion">Gran turismo de lujo con motor V8 sobrealimentado.</p>
-                </div>
-                <div class="tarjeta__pie">
-                    <div class="tarjeta__precio">480.000 €</div>
-                    <div class="tarjeta__acciones">
-                        <a class="acciones__link" href="detalle.html">Ver</a>
-                        <a class="acciones__link" href="formulario.html">Editar</a>
-                        <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+                    <div class="tarjeta__cuerpo">
+                        <h3 class="tarjeta__titulo">Lamborghini Gallardo</h3>
+                        <p class="tarjeta__descripcion">
+                            Deportivo italiano con motor V10 y tracción total.
+                        </p>
                     </div>
-                </div>
-            </article>
-            <article class="tarjeta">
-                <img class="tarjeta__imagen" src="assets/img/fordmustang_gt.jpg" alt="Ford Mustang GT">
-                <div class="tarjeta__cuerpo">
-                    <h3 class="tarjeta__titulo">Ford Mustang GT</h3>
-                    <p class="tarjeta__descripcion">El muscle car de siempre, con motor V8 y mucho carácter.</p>
-                </div>
-                <div class="tarjeta__pie">
-                    <div class="tarjeta__precio">55.900 €</div>
-                    <div class="tarjeta__acciones">
-                        <a class="acciones__link" href="detalle.html">Ver</a>
-                        <a class="acciones__link" href="formulario.html">Editar</a>
-                        <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+
+                    <div class="tarjeta__pie">
+                        <p class="tarjeta__precio">189.900 €</p>
+
+                        <div class="tarjeta__acciones" aria-label="Acciones del Lamborghini Gallardo">
+                            <a class="acciones__link" href="#detalles">Ver</a>
+                            <a class="acciones__link" href="#formulario">Editar</a>
+                            <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+                        </div>
                     </div>
-                </div>
-            </article>
-            <article class="tarjeta">
-                <img class="tarjeta__imagen" src="assets/img/bmw-m3-gtr-from-2005-s-need-for-speed-most-wanted.jpg" alt="BMW M3 GTR">
-                <div class="tarjeta__cuerpo">
-                    <h3 class="tarjeta__titulo">BMW M3 GTR</h3>
-                    <p class="tarjeta__descripcion">Berlina deportiva de origen competición y mucha potencia.</p>
-                </div>
-                <div class="tarjeta__pie">
-                    <div class="tarjeta__precio">150.000 €</div>
-                    <div class="tarjeta__acciones">
-                        <a class="acciones__link" href="detalle.html">Ver</a>
-                        <a class="acciones__link" href="formulario.html">Editar</a>
-                        <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+                </article>
+
+                <article class="tarjeta">
+                    <img
+                        class="tarjeta__imagen"
+                        src="./assets/img/Chevrolet Corvette C6.jpg"
+                        alt="Chevrolet Corvette C6"
+                        width="640"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                    >
+
+                    <div class="tarjeta__cuerpo">
+                        <h3 class="tarjeta__titulo">Chevrolet Corvette C6</h3>
+                        <p class="tarjeta__descripcion">
+                            El deportivo americano de motor V8 y diseño clásico.
+                        </p>
                     </div>
-                </div>
-            </article>
+
+                    <div class="tarjeta__pie">
+                        <p class="tarjeta__precio">64.500 €</p>
+
+                        <div class="tarjeta__acciones" aria-label="Acciones del Chevrolet Corvette C6">
+                            <a class="acciones__link" href="#detalles">Ver</a>
+                            <a class="acciones__link" href="#formulario">Editar</a>
+                            <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img
+                        class="tarjeta__imagen"
+                        src="./assets/img/porsche-carrera-gt-.jpg"
+                        alt="Porsche Carrera GT"
+                        width="640"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                    >
+
+                    <div class="tarjeta__cuerpo">
+                        <h3 class="tarjeta__titulo">Porsche Carrera GT</h3>
+                        <p class="tarjeta__descripcion">
+                            Superdeportivo con motor V10 heredado de la competición.
+                        </p>
+                    </div>
+
+                    <div class="tarjeta__pie">
+                        <p class="tarjeta__precio">850.000 €</p>
+
+                        <div class="tarjeta__acciones" aria-label="Acciones del Porsche Carrera GT">
+                            <a class="acciones__link" href="#detalles">Ver</a>
+                            <a class="acciones__link" href="#formulario">Editar</a>
+                            <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img
+                        class="tarjeta__imagen"
+                        src="./assets/img/Mercedes_BenzSLRMcLaren.jpg"
+                        alt="Mercedes-Benz SLR McLaren"
+                        width="640"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                    >
+
+                    <div class="tarjeta__cuerpo">
+                        <h3 class="tarjeta__titulo">Mercedes-Benz SLR McLaren</h3>
+                        <p class="tarjeta__descripcion">
+                            Gran turismo de lujo con motor V8 sobrealimentado.
+                        </p>
+                    </div>
+
+                    <div class="tarjeta__pie">
+                        <p class="tarjeta__precio">480.000 €</p>
+
+                        <div class="tarjeta__acciones" aria-label="Acciones del Mercedes-Benz SLR McLaren">
+                            <a class="acciones__link" href="#detalles">Ver</a>
+                            <a class="acciones__link" href="#formulario">Editar</a>
+                            <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img
+                        class="tarjeta__imagen"
+                        src="./assets/img/fordmustang_gt.jpg"
+                        alt="Ford Mustang GT"
+                        width="640"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                    >
+
+                    <div class="tarjeta__cuerpo">
+                        <h3 class="tarjeta__titulo">Ford Mustang GT</h3>
+                        <p class="tarjeta__descripcion">
+                            El muscle car de siempre, con motor V8 y mucho carácter.
+                        </p>
+                    </div>
+
+                    <div class="tarjeta__pie">
+                        <p class="tarjeta__precio">55.900 €</p>
+
+                        <div class="tarjeta__acciones" aria-label="Acciones del Ford Mustang GT">
+                            <a class="acciones__link" href="#detalles">Ver</a>
+                            <a class="acciones__link" href="#formulario">Editar</a>
+                            <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img
+                        class="tarjeta__imagen"
+                        src="./assets/img/bmw-m3-gtr-from-2005-s-need-for-speed-most-wanted.jpg"
+                        alt="BMW M3 GTR"
+                        width="640"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                    >
+
+                    <div class="tarjeta__cuerpo">
+                        <h3 class="tarjeta__titulo">BMW M3 GTR</h3>
+                        <p class="tarjeta__descripcion">
+                            Berlina deportiva de origen competición y mucha potencia.
+                        </p>
+                    </div>
+
+                    <div class="tarjeta__pie">
+                        <p class="tarjeta__precio">150.000 €</p>
+
+                        <div class="tarjeta__acciones" aria-label="Acciones del BMW M3 GTR">
+                            <a class="acciones__link" href="#detalles">Ver</a>
+                            <a class="acciones__link" href="#formulario">Editar</a>
+                            <a class="acciones__link acciones__link--peligro" href="#borrar">Borrar</a>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </section>
 
+        <section id="formulario" class="listado" aria-labelledby="formulario-titulo">
+            <h2 class="listado__titulo" id="formulario-titulo">
+                Datos del coche
+            </h2>
 
-        <section id="formulario" class="listado">
-            <h2 class="listado__titulo">Datos del coche</h2>
             <form class="formulario" action="#" method="get">
-            <div class="campo campo--ancho">
-                <label for="modelo">Modelo</label>
-                <input class="campo__entrada" id="modelo" name="modelo" type="text" required minlength="3" maxlength="40">
-                <p class="campo__error">Escribe un modelo de entre 3 y 40 caracteres.</p>
-            </div>
-            <div class="campo campo--ancho">
-                <label for="descripcion">Descripción</label>
-                <textarea class="campo__entrada" id="descripcion" name="descripcion" rows="4" required minlength="10" maxlength="200"></textarea>
-                <p class="campo__error">La descripción debe tener entre 10 y 200 caracteres.</p>
-            </div>
-            <div class="campo">
-                <label for="potencia">Potencia (CV)</label>
-                <input class="campo__entrada" id="potencia" name="potencia" type="number" required min="50" max="1000" step="1">
-                <p class="campo__error">Indica una potencia entera entre 50 y 1000 CV.</p>
-            </div>
-            <div class="campo">
-                <label for="precio">Precio (€)</label>
-                <input class="campo__entrada" id="precio" name="precio" type="number" required min="1000" step="0.01">
-                <p class="campo__error">El precio debe ser de al menos 1000 €.</p>
-            </div>
-            <div class="campo">
-                <label for="fecha">Fecha de lanzamiento</label>
-                <input class="campo__entrada" id="fecha" name="fecha" type="date" required>
-                <p class="campo__error">Elige una fecha de lanzamiento.</p>
-            </div>
-            <div class="campo">
-                <label for="plazas">Plazas</label>
-                <input class="campo__entrada" id="plazas" name="plazas" type="number" required min="2" max="9" step="1">
-                <p class="campo__error">Las plazas deben estar entre 2 y 9.</p>
-            </div>
+
+                <div class="campo campo--ancho">
+                    <label for="modelo">Modelo</label>
+                    <input
+                        class="campo__entrada"
+                        id="modelo"
+                        name="modelo"
+                        type="text"
+                        required
+                        minlength="3"
+                        maxlength="40"
+                        autocomplete="off"
+                    >
+                    <p class="campo__error">
+                        Escribe un modelo de entre 3 y 40 caracteres.
+                    </p>
+                </div>
+
+                <div class="campo campo--ancho">
+                    <label for="descripcion">Descripción</label>
+                    <textarea
+                        class="campo__entrada"
+                        id="descripcion"
+                        name="descripcion"
+                        rows="4"
+                        required
+                        minlength="10"
+                        maxlength="200"
+                    ></textarea>
+                    <p class="campo__error">
+                        La descripción debe tener entre 10 y 200 caracteres.
+                    </p>
+                </div>
+
+                <div class="campo">
+                    <label for="potencia">Potencia (CV)</label>
+                    <input
+                        class="campo__entrada"
+                        id="potencia"
+                        name="potencia"
+                        type="number"
+                        required
+                        min="50"
+                        max="1000"
+                        step="1"
+                    >
+                    <p class="campo__error">
+                        Indica una potencia entera entre 50 y 1000 CV.
+                    </p>
+                </div>
+
+                <div class="campo">
+                    <label for="precio">Precio (€)</label>
+                    <input
+                        class="campo__entrada"
+                        id="precio"
+                        name="precio"
+                        type="number"
+                        required
+                        min="1000"
+                        step="0.01"
+                    >
+                    <p class="campo__error">
+                        El precio debe ser de al menos 1000 €.
+                    </p>
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha de lanzamiento</label>
+                    <input
+                        class="campo__entrada"
+                        id="fecha"
+                        name="fecha"
+                        type="date"
+                        required
+                    >
+                    <p class="campo__error">
+                        Elige una fecha de lanzamiento.
+                    </p>
+                </div>
+
+                <div class="campo">
+                    <label for="plazas">Plazas</label>
+                    <input
+                        class="campo__entrada"
+                        id="plazas"
+                        name="plazas"
+                        type="number"
+                        required
+                        min="2"
+                        max="9"
+                        step="1"
+                    >
+                    <p class="campo__error">
+                        Las plazas deben estar entre 2 y 9.
+                    </p>
+                </div>
+
                 <div class="campo campo--ancho campo--check">
-                    <input class="campo__casilla" type="checkbox" id="electrico" name="electrico">
+                    <input
+                        class="campo__casilla"
+                        type="checkbox"
+                        id="electrico"
+                        name="electrico"
+                        value="si"
+                    >
                     <label for="electrico">Es un coche eléctrico</label>
                 </div>
+
                 <div class="formulario__acciones">
-                    <button class="boton boton--principal" type="submit">Guardar coche</button>
-                    <a class="boton" href="index.html">Cancelar</a>
+                    <button class="boton boton--principal" type="submit">
+                        Guardar coche
+                    </button>
+                    <a class="boton" href="#catalogo">Cancelar</a>
                 </div>
+
             </form>
         </section>
-        
-        <section id="detalles" class="detalle__seccion">
-        <a class="detalle__volver" href="index.html">Volver al catálogo</a>
-        <article class="detalle">
-            <img class="detalle__imagen" src="assets/img/Lamborghini Gallardo.jpg" alt="Lamborghini Gallardo">
-                <h2 class="detalle__titulo">Lamborghini Gallardo</h2>
-                <p class="detalle__descripcion">Deportivo italiano con motor V10 y tracción total, pensado para disfrutar de la conducción.</p>
+
+        <section id="detalles" class="detalle__seccion" aria-labelledby="detalle-titulo">
+            <a class="detalle__volver" href="#catalogo">
+                Volver al catálogo
+            </a>
+
+            <article class="detalle">
+                <img
+                    class="detalle__imagen"
+                    src="./assets/img/Lamborghini Gallardo.jpg"
+                    alt="Lamborghini Gallardo"
+                    width="900"
+                    height="600"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h2 class="detalle__titulo" id="detalle-titulo">
+                    Lamborghini Gallardo
+                </h2>
+
+                <p class="detalle__descripcion">
+                    Deportivo italiano con motor V10 y tracción total,
+                    pensado para disfrutar de la conducción.
+                </p>
+
                 <dl class="datos">
                     <div class="datos__item">
                         <dt class="datos__nombre">Potencia</dt>
                         <dd class="datos__valor">520 CV</dd>
                     </div>
+
                     <div class="datos__item">
                         <dt class="datos__nombre">Precio</dt>
                         <dd class="datos__valor">189.900 €</dd>
                     </div>
+
                     <div class="datos__item">
                         <dt class="datos__nombre">Fecha de lanzamiento</dt>
-                        <dd class="datos__valor">15/03/2003</dd>
+                        <dd class="datos__valor">
+                            <time datetime="2003-03-15">15/03/2003</time>
+                        </dd>
                     </div>
+
                     <div class="datos__item">
                         <dt class="datos__nombre">Eléctrico</dt>
                         <dd class="datos__valor">No</dd>
                     </div>
+
                     <div class="datos__item">
                         <dt class="datos__nombre">Plazas</dt>
                         <dd class="datos__valor">2</dd>
                     </div>
                 </dl>
+
                 <div class="detalle__acciones">
-                    <a class="boton boton--principal" href="formulario.html">Editar</a>
-                    <a class="boton" href="#borrar">Borrar</a>
+                    <a class="boton boton--principal" href="#formulario">
+                        Editar
+                    </a>
+                    <a class="boton" href="#borrar">
+                        Borrar
+                    </a>
                 </div>
-        </article>
-    <div class="popup" id="borrar">
-        <div class="popup__caja">
-            <h3 class="popup__titulo">¿Borrar este coche?</h3>
-            <p class="popup__texto">Esta acción no se puede deshacer.</p>
-            <div class="popup__acciones">
-                <a class="boton" href="#">Cancelar</a>
-                <a class="boton boton--peligro" href="#">Sí, borrar</a>
-            </div>
-        </div>
-    </div>
-</section>
-
-
+            </article>
+        </section>
 
     </main>
+
     <div class="popup" id="borrar">
-        <div class="popup__caja">
-            <h3 class="popup__titulo">¿Borrar este coche?</h3>
-            <p class="popup__texto">Esta acción no se puede deshacer.</p>
+        <div class="popup__caja" role="dialog" aria-modal="true" aria-labelledby="borrar-titulo" aria-describedby="borrar-descripcion">
+            <h2 class="popup__titulo" id="borrar-titulo">
+                ¿Borrar este coche?
+            </h2>
+
+            <p class="popup__texto" id="borrar-descripcion">
+                Esta acción no se puede deshacer.
+            </p>
+
             <div class="popup__acciones">
-                <a class="boton" href="#">Cancelar</a>
-                <a class="boton boton--peligro" href="#">Sí, borrar</a>
+                <a class="boton" href="#catalogo">Cancelar</a>
+                <a class="boton boton--peligro" href="#catalogo">Sí, borrar</a>
             </div>
         </div>
     </div>
+
     <footer class="fondo-oscuro">
         <div class="contenido">
-            <div class="pie">© 2026 el coche</div>
+            <p class="pie">&copy; 2026 Aurum Motors</p>
         </div>
     </footer>
+
 </body>
 </html>
