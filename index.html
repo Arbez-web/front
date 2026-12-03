@@ -128,6 +128,99 @@
             </article>
             </div>
         </section>
+
+
+        <section id="formulario" class="listado">
+            <h2 class="listado__titulo">Datos del coche</h2>
+            <form class="formulario" action="#" method="get">
+            <div class="campo campo--ancho">
+                <label for="modelo">Modelo</label>
+                <input class="campo__entrada" id="modelo" name="modelo" type="text" required minlength="3" maxlength="40">
+                <p class="campo__error">Escribe un modelo de entre 3 y 40 caracteres.</p>
+            </div>
+            <div class="campo campo--ancho">
+                <label for="descripcion">Descripción</label>
+                <textarea class="campo__entrada" id="descripcion" name="descripcion" rows="4" required minlength="10" maxlength="200"></textarea>
+                <p class="campo__error">La descripción debe tener entre 10 y 200 caracteres.</p>
+            </div>
+            <div class="campo">
+                <label for="potencia">Potencia (CV)</label>
+                <input class="campo__entrada" id="potencia" name="potencia" type="number" required min="50" max="1000" step="1">
+                <p class="campo__error">Indica una potencia entera entre 50 y 1000 CV.</p>
+            </div>
+            <div class="campo">
+                <label for="precio">Precio (€)</label>
+                <input class="campo__entrada" id="precio" name="precio" type="number" required min="1000" step="0.01">
+                <p class="campo__error">El precio debe ser de al menos 1000 €.</p>
+            </div>
+            <div class="campo">
+                <label for="fecha">Fecha de lanzamiento</label>
+                <input class="campo__entrada" id="fecha" name="fecha" type="date" required>
+                <p class="campo__error">Elige una fecha de lanzamiento.</p>
+            </div>
+            <div class="campo">
+                <label for="plazas">Plazas</label>
+                <input class="campo__entrada" id="plazas" name="plazas" type="number" required min="2" max="9" step="1">
+                <p class="campo__error">Las plazas deben estar entre 2 y 9.</p>
+            </div>
+                <div class="campo campo--ancho campo--check">
+                    <input class="campo__casilla" type="checkbox" id="electrico" name="electrico">
+                    <label for="electrico">Es un coche eléctrico</label>
+                </div>
+                <div class="formulario__acciones">
+                    <button class="boton boton--principal" type="submit">Guardar coche</button>
+                    <a class="boton" href="index.html">Cancelar</a>
+                </div>
+            </form>
+        </section>
+        
+        <section class="detalle__seccion">
+        <a class="detalle__volver" href="index.html">Volver al catálogo</a>
+        <article class="detalle">
+            <img class="detalle__imagen" src="assets/img/Lamborghini Gallardo.jpg" alt="Lamborghini Gallardo">
+                <h2 class="detalle__titulo">Lamborghini Gallardo</h2>
+                <p class="detalle__descripcion">Deportivo italiano con motor V10 y tracción total, pensado para disfrutar de la conducción.</p>
+                <dl class="datos">
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Potencia</dt>
+                        <dd class="datos__valor">520 CV</dd>
+                    </div>
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Precio</dt>
+                        <dd class="datos__valor">189.900 €</dd>
+                    </div>
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Fecha de lanzamiento</dt>
+                        <dd class="datos__valor">15/03/2003</dd>
+                    </div>
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Eléctrico</dt>
+                        <dd class="datos__valor">No</dd>
+                    </div>
+                    <div class="datos__item">
+                        <dt class="datos__nombre">Plazas</dt>
+                        <dd class="datos__valor">2</dd>
+                    </div>
+                </dl>
+                <div class="detalle__acciones">
+                    <a class="boton boton--principal" href="formulario.html">Editar</a>
+                    <a class="boton" href="#borrar">Borrar</a>
+                </div>
+        </article>
+    <div class="popup" id="borrar">
+        <div class="popup__caja">
+            <h3 class="popup__titulo">¿Borrar este coche?</h3>
+            <p class="popup__texto">Esta acción no se puede deshacer.</p>
+            <div class="popup__acciones">
+                <a class="boton" href="#">Cancelar</a>
+                <a class="boton boton--peligro" href="#">Sí, borrar</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
     </main>
     <div class="popup" id="borrar">
         <div class="popup__caja">
